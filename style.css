@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+}
+
+a {
+    color: red;
+    text-decoration: none;
+}
+
+a:hover{
+    color: black;
+}
+
+a:focus{
+    color: yellow;
+}
+
+a:visited{
+    color: blue;
+}
+
+i {
+    font-size:70px;
+    color: red;
+}
+
+i:hover{
+    color:darkgray;
+}
